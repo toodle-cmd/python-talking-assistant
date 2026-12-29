@@ -1,4 +1,4 @@
-# Python Talking Assistant 🗣️
+# Python Talking Assistant 
 
 ## About the Project
 
@@ -71,3 +71,7 @@ While building this project, I learned:
 ## Note
 
 This is my beginner-level Python project, created for learning and practice. It uses Windows Speech API and is designed for Windows systems.
+
+
+## output screenshot
+![Python Talking Assistant output](output.png)
